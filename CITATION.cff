@@ -1,7 +1,7 @@
 message: "if you use this software please cite as per below"
-  authors:
-    -family-names: "carlin"
-    -given-names: "domhnall"
-  title: "my super awesome research code"
-  version: "v1.0"
-  doi:"10.5072/zenodo.663697"
+authors:
+- family-names: "carlin"
+  given-names: "domhnall"
+title: "my super awesome research code"
+version: "v1.0"
+doi:"10.5072/zenodo.663697"
